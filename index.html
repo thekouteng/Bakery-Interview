@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf7f1">
+<title>Bakery Interview · Australia</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="questions.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+<header>
+<div><div class="eyebrow">AUSTRALIA &nbsp; / &nbsp; INTERVIEW PRACTICE</div>
+<h1>Bakery interview</h1></div>
+<svg aria-hidden="true" viewBox="0 0 180 104" width="161" fill="none" stroke="#723f20" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+<defs>
+<g id="w"><path d="M0 0Q14-29 9-74"/><g fill="#f6c275"><path d="M7-19Q-9-25-5-40Q8-30 7-19ZM8-23Q8-39 24-44Q20-28 8-23ZM10-38Q-4-46-2-59Q10-53 10-38ZM10-41Q11-56 23-63Q23-50 10-41ZM10-56Q1-68 10-80Q19-67 10-56Z"/></g>
+</defs>
+<use href="#w" transform="translate(113 86) rotate(36) scale(.91)"/>
+<use href="#w" transform="translate(104 80) rotate(11)"/>
+<ellipse cx="85" cy="93" rx="72" ry="4" fill="#eadcca" stroke="none"/>
+<path fill="#ce7939" d="M10 72Q7 56 31 39Q63 16 104 31Q132 41 140 66Q144 82 126 87Q88 99 25 88Q12 86 10 72Z"/>
+<path fill="#f6ad55" d="M10 71C5 43 57 14 96 28Q134 37 140 66Q140 81 80 83Q15 85 10 71Z"/>
+<path fill="#ffe2a1" d="M44 32Q22 46 34 66Q35 48 58 27ZM78 25Q47 40 58 67Q62 46 92 27ZM107 32Q80 42 82 68Q92 48 119 39Z"/>
+<path d="M20 65l2-3m21 8 2-3m24 7 1-3m30-5 3-3m13-7 2-1m8 11 2-4M17 75l-2-3m83 15 8-1m6-1 9-2m-88 3 11 1"/>
+</svg>
+</header>
+<section class="card">
+<div class="panel">
+<div class="top"><span id="counter"></span><span id="status" role="status">Ready</span></div>
+<div id="wave" aria-hidden="true"></div>
+<p id="prompt" hidden></p>
+<div class="tools">
+<button id="listen"><i class="play"></i>Play question</button>
+<button id="show" aria-expanded="false" aria-controls="prompt"><i class="eye"></i>Show question</button>
+</div>
+</div>
+<div class="tray">
+<button id="record"><i class="mic"></i>Record answer</button>
+<button id="next">Next question<i class="arrow"></i></button>
+</div>
+<p role="alert" id="error" hidden></p>
+</section>
+<section id="history" hidden>
+<h2>Session history <span id="count"></span></h2>
+<div id="list"></div>
+</section>
+</main>
+</body>
+</html>
